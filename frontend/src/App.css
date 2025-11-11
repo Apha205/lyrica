@@ -1,0 +1,14 @@
+/* App-specific styles */
+.app {
+  min-height: 100vh;
+  position: relative;
+  background: transparent; /* Let the night sky show through */
+}
+
+/* Ensure proper layering */
+.main-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Additional app-level styles can be added here */
